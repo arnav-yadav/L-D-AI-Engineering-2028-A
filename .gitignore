@@ -4,3 +4,9 @@ node_modules/
 !.env.example
 data/api.txt
 .DS_Store
+
+# local notes for assignment sessions
+assignments/PROMPT.md
+
+# separate repo: github.com/arnav-yadav/ai-engineering-assignments
+assignments/submission/
